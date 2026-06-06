@@ -1,0 +1,26 @@
+name: Information Security CI-CD Pipeline
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository Source Code
+        uses: actions/checkout@v4
+
+      - name: Show Current Directory Path
+        run: pwd
+
+      - name: List Directory Files
+        run: ls -la
+
+      - name: Create New Artifact Directory
+        run: mkdir -p build_output
+
+      - name: Output Learning Progress Text
+        run: echo "I am learning Github Actions"
+
